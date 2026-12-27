@@ -1,4 +1,5 @@
-::: {align="center"}
+<div align="center">
+
 <img src="moeinitcalculator.png" width="100%" alt="MOEINIT Calculator Banner">
 
 # 🧮 MOEINIT Calculator
