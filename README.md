@@ -308,7 +308,7 @@ https://github.com/moeinhe83/Calculator
 
 ------------------------------------------------------------------------
 
-
+::: {align="center"}
 ### ❤️ Thank You for Supporting MOEINIT Calculator
 
 **Developed and maintained by Moein Heshmati**
