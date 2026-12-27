@@ -1,0 +1,253 @@
+MOEINIT CALCULATOR PERSONAL USE LICENSE (MH-PUL 1.0)
+
+Copyright (c) 2026 Moein Heshmati. All Rights Reserved.
+
+Project: MOEINIT Calculator
+
+Official Repository: https://github.com/moeinhe83/Calculator
+
+Developer: Moein Heshmati
+
+------------------------------------------------------------------------
+
+# English
+
+### 1. OWNERSHIP AND COPYRIGHT
+
+MOEINIT Calculator, including its original source code, application
+design, original graphics, documentation, and other original materials,
+is the intellectual property of Moein Heshmati and is protected by
+applicable copyright and intellectual property laws.
+
+All rights not expressly granted under this license are reserved by the
+copyright holder.
+
+### 2. PERMITTED USE
+
+Subject to the terms of this license, users are granted limited,
+non-exclusive, non-transferable permission to:
+
+-   View and inspect the project's source code.
+-   Download and run the software for personal use.
+-   Use the software for personal learning and educational purposes.
+-   Study the source code for non-commercial educational purposes.
+-   Make local modifications for personal and educational use only.
+
+This license does not transfer ownership or copyright to any user.
+
+### 3. PROHIBITED ACTIVITIES
+
+Without prior written permission from the copyright holder, users are
+NOT permitted to:
+
+-   Copy and republish the project's source code outside the permissions
+    granted by this license.
+-   Redistribute or publicly release the original or modified versions
+    of the project.
+-   Publish the project or its copies in other repositories or
+    platforms.
+-   Sell, sublicense, rent, or commercially distribute the software.
+-   Use the original project or its source code for commercial purposes.
+-   Claim authorship, ownership, or original development of this
+    project.
+-   Remove, modify, or conceal copyright and ownership notices.
+-   Use the project's original branding, name, or identity in a way that
+    falsely suggests ownership or official affiliation.
+
+### 4. MODIFICATIONS AND DERIVATIVE WORKS
+
+Users may modify their local copy of the software for personal and
+educational purposes.
+
+However, publishing, distributing, selling, or making modified versions
+publicly available without prior written permission is prohibited,
+except where applicable law or overriding platform terms provide
+otherwise.
+
+All original copyright notices must remain intact.
+
+### 5. GITHUB PLATFORM TERMS
+
+This license does not override GitHub's Terms of Service.
+
+By making this repository public, the copyright holder acknowledges the
+permissions granted to GitHub and its users under the applicable GitHub
+Terms of Service, including permissions related to viewing and forking
+public repositories.
+
+Any use beyond those platform permissions must comply with this license
+or a separate written authorization.
+
+### 6. THIRD-PARTY SOFTWARE AND DEPENDENCIES
+
+This project uses Python and Tkinter, along with Python standard-library
+modules.
+
+Python and any third-party components, if included in a distribution,
+remain subject to their respective licenses and copyright terms.
+
+Nothing in this license is intended to restrict rights independently
+granted by third-party licenses.
+
+This license applies only to original materials owned by Moein Heshmati.
+
+### 7. NO WARRANTY
+
+The software is provided "AS IS", without warranties of any kind,
+express or implied, including but not limited to warranties of
+merchantability, fitness for a particular purpose, and non-infringement,
+to the extent permitted by applicable law.
+
+The copyright holder does not guarantee that the software will be
+error-free, uninterrupted, or suitable for every purpose.
+
+### 8. TERMINATION
+
+Any permission granted under this license may terminate if a user
+materially violates its terms, subject to applicable law and any
+required legal procedures.
+
+Upon termination, the user must cease activities that are no longer
+authorized under this license.
+
+### 9. COMMERCIAL LICENSING AND PERMISSIONS
+
+Requests for commercial use, redistribution, publication of modified
+versions, or other permissions must be submitted in writing to the
+copyright holder.
+
+Copyright Holder: Moein Heshmati
+
+Official Repository: https://github.com/moeinhe83/Calculator
+
+### 10. APPLICABLE LAW
+
+This license is subject to applicable copyright laws and mandatory legal
+provisions governing the relevant use.
+
+If any provision is found unenforceable, the remaining provisions shall
+remain effective to the extent permitted by applicable law.
+
+------------------------------------------------------------------------
+
+# فارسی
+
+### ۱. مالکیت و حقوق نشر
+
+نرم‌افزار MOEINIT Calculator، شامل کد منبع اصلی، طراحی برنامه، تصاویر و
+گرافیک‌های اختصاصی، مستندات و سایر محتوای اصلی آن، متعلق به Moein
+Heshmati است و تحت حمایت قوانین مربوط به حق نشر و مالکیت معنوی قرار
+دارد.
+
+تمامی حقوقی که صراحتاً در این مجوز به کاربران اعطا نشده‌اند، برای صاحب
+حقوق اثر محفوظ خواهند بود.
+
+### ۲. استفاده‌های مجاز
+
+با رعایت شرایط این مجوز، به کاربران اجازه‌ای محدود، غیرانحصاری و
+غیرقابل‌انتقال داده می‌شود تا بتوانند:
+
+-   کد منبع پروژه را مشاهده و بررسی کنند.
+-   نرم‌افزار را برای استفاده شخصی دانلود و اجرا کنند.
+-   از نرم‌افزار برای یادگیری شخصی و اهداف آموزشی استفاده کنند.
+-   کد منبع را با اهداف آموزشی و غیرتجاری مطالعه کنند.
+-   صرفاً برای استفاده شخصی و آموزشی، تغییراتی در نسخه محلی خود ایجاد
+    کنند.
+
+این مجوز به معنای انتقال مالکیت یا حقوق نشر نرم‌افزار به کاربران نیست.
+
+### ۳. فعالیت‌های ممنوع
+
+بدون دریافت اجازه کتبی قبلی از صاحب حقوق اثر، کاربران مجاز به انجام
+موارد زیر نیستند:
+
+-   کپی و بازنشر کد منبع پروژه خارج از محدوده مجوزهای اعطاشده در این
+    سند.
+-   توزیع مجدد یا انتشار عمومی نسخه اصلی یا نسخه‌های تغییر‌یافته پروژه.
+-   انتشار پروژه یا نسخه‌های کپی‌شده آن در مخازن یا پلتفرم‌های دیگر.
+-   فروش، اعطای مجوز فرعی، اجاره یا توزیع تجاری نرم‌افزار.
+-   استفاده تجاری از پروژه اصلی یا کد منبع آن.
+-   معرفی خود به‌عنوان نویسنده، مالک یا توسعه‌دهنده اصلی این پروژه.
+-   حذف، تغییر یا پنهان‌کردن اطلاعیه‌های مربوط به حق نشر و مالکیت.
+-   استفاده از نام، نشان تجاری یا هویت بصری پروژه به شکلی که به‌اشتباه
+    مالکیت یا وابستگی رسمی را القا کند.
+
+### ۴. تغییرات و آثار مشتق‌شده
+
+کاربران می‌توانند نسخه محلی نرم‌افزار را برای اهداف شخصی و آموزشی تغییر
+دهند.
+
+با این حال، انتشار، توزیع، فروش یا در دسترس عموم قرار دادن نسخه‌های
+تغییر‌یافته، بدون دریافت اجازه کتبی قبلی ممنوع است؛ مگر در مواردی که
+قوانین لازم‌الاجرا یا شرایط بالادستی پلتفرم، حقوق دیگری را به رسمیت
+بشناسند.
+
+تمامی اطلاعیه‌های اصلی مربوط به حق نشر و مالکیت باید حفظ شوند.
+
+### ۵. شرایط پلتفرم گیت‌هاب
+
+این مجوز جایگزین یا ناقض شرایط استفاده GitHub نیست.
+
+با عمومی‌کردن این مخزن، صاحب حقوق اثر، مجوزهای لازم را که مطابق شرایط
+استفاده GitHub به این پلتفرم و کاربران آن اعطا می‌شود، از جمله مجوزهای
+مرتبط با مشاهده و Fork کردن مخازن عمومی، به رسمیت می‌شناسد.
+
+هرگونه استفاده فراتر از مجوزهای مربوط به پلتفرم باید مطابق این سند یا
+مجوز کتبی جداگانه انجام شود.
+
+### ۶. نرم‌افزارها و وابستگی‌های شخص ثالث
+
+این پروژه از زبان Python، کتابخانه Tkinter و ماژول‌های کتابخانه استاندارد
+پایتون استفاده می‌کند.
+
+Python و هرگونه مؤلفه شخص ثالث که احتمالاً در نسخه‌های توزیع‌شده نرم‌افزار
+قرار گیرد، تابع مجوزها و شرایط حق نشر اختصاصی خود هستند.
+
+هیچ‌یک از مفاد این مجوز با هدف محدودکردن حقوقی که به‌صورت مستقل تحت
+مجوزهای شخص ثالث اعطا شده‌اند، تنظیم نشده است.
+
+این مجوز صرفاً شامل محتوای اصلی متعلق به Moein Heshmati می‌شود.
+
+### ۷. سلب مسئولیت و ضمانت
+
+این نرم‌افزار به همان شکلی که ارائه شده است (AS IS)، بدون هرگونه ضمانت
+صریح یا ضمنی، از جمله ضمانت قابلیت فروش، تناسب برای هدفی خاص و عدم نقض
+حقوق دیگران، تا حد مجاز قانونی ارائه می‌شود.
+
+صاحب حقوق اثر تضمینی درباره بدون خطا بودن، عملکرد بدون وقفه یا مناسب‌بودن
+نرم‌افزار برای تمامی اهداف ارائه نمی‌دهد.
+
+### ۸. لغو مجوز
+
+در صورت نقض اساسی شرایط این مجوز توسط کاربر، هرگونه اجازه اعطاشده ممکن
+است با رعایت قوانین لازم‌الاجرا و تشریفات قانونی موردنیاز، لغو شود.
+
+پس از لغو مجوز، کاربر موظف است فعالیت‌هایی را که دیگر مجاز نیستند، متوقف
+کند.
+
+### ۹. مجوزهای تجاری و درخواست اجازه
+
+درخواست‌های مربوط به استفاده تجاری، توزیع مجدد، انتشار نسخه‌های تغییر‌یافته
+یا دریافت سایر مجوزها باید به‌صورت کتبی برای صاحب حقوق اثر ارسال شوند.
+
+صاحب حقوق اثر: Moein Heshmati
+
+مخزن رسمی پروژه: https://github.com/moeinhe83/Calculator
+
+### ۱۰. قوانین قابل اجرا
+
+این مجوز تابع قوانین مربوط به حق نشر و مقررات آمره‌ای است که بر استفاده
+موردنظر حاکم هستند.
+
+در صورتی که هر یک از مفاد این مجوز غیرقابل‌اجرا تشخیص داده شود، سایر مفاد
+تا حدی که قوانین اجازه می‌دهند معتبر و لازم‌الاجرا باقی خواهند ماند.
+
+------------------------------------------------------------------------
+
+MOEINIT CALCULATOR
+
+Copyright (c) 2026 Moein Heshmati. All Rights Reserved.
+
+از احترام شما به حقوق سازنده سپاسگزاریم.
+
+با علاقه توسعه داده شده توسط Moein Heshmati.
