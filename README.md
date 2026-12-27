@@ -1,21 +1,23 @@
-<div align="center"> 
+<div align="center">
 
-<img src="moeinitcalculator.png" width="100%" alt="MOEINIT Calculator Banner">
+<img src="./moeinitcalculator.png" width="100%" alt="MOEINIT Calculator Banner">
 
-# 🧮 MOEINIT Calculator
+<h1>🧮 MOEINIT Calculator</h1>
 
-**A Fast, Simple, and Powerful Desktop Calculator**
+<p><strong>A Fast, Simple, and Powerful Desktop Calculator</strong></p>
 
-**ماشین‌حساب دسکتاپ سریع، ساده و کاربردی**
+<p>ماشین‌حساب دسکتاپ سریع، ساده و کاربردی</p>
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg)]()
-[![Interface](https://img.shields.io/badge/Interface-Desktop-orange.svg)]()
-[![License](https://img.shields.io/badge/License-MH--PUL%201.0-green.svg)]()
-:::
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue.svg" alt="Python">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Interface-Desktop-orange.svg" alt="Interface">
+  <img src="https://img.shields.io/badge/License-MH--PUL%201.0-green.svg" alt="License">
+</p>
 
-<div>
-------------------------------------------------------------------------
+</div>
+
+-------------------------------------------------------------------------------------------
 
 # English
 
@@ -306,7 +308,7 @@ https://github.com/moeinhe83/Calculator
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### ❤️ Thank You for Supporting MOEINIT Calculator
 
 **Developed and maintained by Moein Heshmati**
