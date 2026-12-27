@@ -1,5 +1,5 @@
 ::: {align="center"}
-`<img src="Moeinit%20Calculator_%20Fast,%20Simple,%20Powerful.png" width="100%" alt="MOEINIT Calculator Banner">`{=html}
+`<img src="moeinitcalculator.png" width="100%" alt="MOEINIT Calculator Banner">`{=html}
 
 # 🧮 MOEINIT Calculator
 
