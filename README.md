@@ -17,40 +17,33 @@
 
 </div>
 
--------------------------------------------------------------------------------------------
+---
 
 # English
 
 ## 📌 About the Project
 
-**MOEINIT Calculator** is a lightweight desktop calculator built with
-Python and Tkinter. It provides a clean graphical interface for everyday
-arithmetic and a selection of scientific calculations.
+**MOEINIT Calculator** is a lightweight desktop calculator built with Python and Tkinter. It provides a clean graphical interface for everyday arithmetic and a selection of scientific calculations.
 
-The application is designed to be simple and comfortable to use, with
-keyboard support, calculation history, and light and dark themes.
-Desktop versions are available for **Windows and Linux**.
+The application is designed to be simple and comfortable to use, with keyboard support, calculation history, and light and dark themes. Desktop versions are available for **Windows and Linux**.
 
 ## ✨ Features
 
--   ➕ Basic arithmetic operations: addition, subtraction,
-    multiplication, and division.
--   🧪 Scientific functions: square root, absolute value, powers, and
-    logarithm (base 10).
--   📐 Trigonometric functions: sine, cosine, and tangent (in degrees).
--   📊 Percentage calculation.
--   🌓 Light and dark themes.
--   🕘 Calculation history, with the ability to reuse a previous result.
--   ⌨️ Keyboard input and shortcuts.
--   🖥️ Desktop support for Windows and Linux.
--   🎨 Clean interface with custom calculator buttons.
+- ➕ Basic arithmetic operations: addition, subtraction, multiplication, and division.
+- 🧪 Scientific functions: square root, absolute value, powers, and logarithm (base 10).
+- 📐 Trigonometric functions: sine, cosine, and tangent (in degrees).
+- 📊 Percentage calculation.
+- 🌓 Light and dark themes.
+- 🕘 Calculation history, with the ability to reuse a previous result.
+- ⌨️ Keyboard input and shortcuts.
+- 🖥️ Desktop support for Windows and Linux.
+- 🎨 Clean interface with custom calculator buttons.
 
 ## 🛠️ Technologies Used
 
--   Python
--   Tkinter (Python standard GUI library)
--   Python standard libraries: `ast`, `math`, `operator`, `pathlib`, and
-    `sys`
+- Python
+- Tkinter (Python standard GUI library)
+- Python standard libraries: `ast`, `math`, `operator`, `pathlib`, and `sys`
 
 ## 📥 Installation
 
@@ -58,13 +51,13 @@ Desktop versions are available for **Windows and Linux**.
 
 **1. Clone the repository:**
 
-``` bash
+```bash
 git clone https://github.com/moeinhe83/Calculator.git
 ```
 
 **2. Navigate to the project directory:**
 
-``` bash
+```bash
 cd Calculator
 ```
 
@@ -72,63 +65,65 @@ cd Calculator
 
 On Ubuntu/Debian-based Linux distributions, install Tkinter if needed:
 
-``` bash
+```bash
 sudo apt update
 sudo apt install python3-tk
 ```
 
 **4. Run the application:**
 
-``` bash
+```bash
 python3 calculator.py
 ```
 
 On Windows, you can run:
 
-``` bash
+```bash
 python calculator.py
 ```
 
 ### Option 2: Download the Desktop Executable
 
-You can download a ready-to-run desktop version for your operating
-system from the **GitHub Releases** section.
+You can download a ready-to-run desktop version for your operating system from the **GitHub Releases** section.
 
--   **Windows:** Run `calculator.exe`.
--   **Linux:** Make the `calculator` file executable and run it:
+- **Windows:** Run `calculator.exe`.
+- **Linux:** Make the `calculator` file executable and run it:
 
-``` bash
+```bash
 chmod +x calculator
 ./calculator
 ```
 
-The standalone executable normally does not require a separate Python
-installation.
+The standalone executable normally does not require a separate Python installation.
 
 ## ⌨️ Keyboard Controls
 
--   `0`--`9`: Enter numbers.
--   `+`, `-`, `*`, `/`: Arithmetic operations.
--   `.`: Decimal point.
--   `(` and `)`: Parentheses.
--   `Enter`: Calculate the result.
--   `Backspace`: Delete the last character.
--   `Esc`: Clear the current expression.
--   `^`: Power operation.
+- `0`–`9`: Enter numbers.
+- `+`, `-`, `*`, `/`: Arithmetic operations.
+- `.`: Decimal point.
+- `(` and `)`: Parentheses.
+- `Enter`: Calculate the result.
+- `Backspace`: Delete the last character.
+- `Esc`: Clear the current expression.
+- `^`: Power operation.
 
 ## 📸 Screenshots
 
 Take a look at the MOEINIT Calculator interface:
 
-::: {align="center"}
-### Screenshot 1
+<div align="center">
 
-`<img src="1.png" width="85%" alt="MOEINIT Calculator Screenshot 1">`{=html}
+<h3>Screenshot 1</h3>
 
-### Screenshot 2
+<img src="./1.png" width="85%" alt="MOEINIT Calculator Screenshot 1">
 
-`<img src="2.png" width="85%" alt="MOEINIT Calculator Screenshot 2">`{=html}
-:::
+<br><br>
+
+<h3>Screenshot 2</h3>
+
+<img src="./2.png" width="85%" alt="MOEINIT Calculator Screenshot 2">
+
+</div>
 
 ## ⚖️ Copyright & License
 
@@ -138,62 +133,49 @@ Take a look at the MOEINIT Calculator interface:
 
 Copyright © 2026 Moein Heshmati. All Rights Reserved.
 
-MOEINIT Calculator is distributed under the **Moein Heshmati Personal
-Use License (MH-PUL 1.0)**.
+MOEINIT Calculator is distributed under the **Moein Heshmati Personal Use License (MH-PUL 1.0)**.
 
-You are permitted to view, study, and run this software for personal and
-educational purposes under the terms of the `LICENSE` file.
+You are permitted to view, study, and run this software for personal and educational purposes under the terms of the `LICENSE` file.
 
-Unauthorized redistribution, republication, resale, and commercial use
-are prohibited without prior written permission from the copyright
-holder.
+Unauthorized redistribution, republication, resale, and commercial use are prohibited without prior written permission from the copyright holder.
 
-Please do not claim this project as your original work or misrepresent
-its ownership.
+Please do not claim this project as your original work or misrepresent its ownership.
 
 **Official Repository:**
 
 https://github.com/moeinhe83/Calculator
 
-For licensing permissions and commercial inquiries, please contact the
-copyright holder.
+For licensing permissions and commercial inquiries, please contact the copyright holder.
 
-Thank you for respecting the developer's work and supporting fair
-software development. ❤️
+Thank you for respecting the developer's work and supporting fair software development. ❤️
 
-------------------------------------------------------------------------
+---
 
 # فارسی
 
 ## 📌 درباره پروژه
 
-**MOEINIT Calculator** یک نرم‌افزار ماشین‌حساب دسکتاپ سبک است که با زبان
-Python و کتابخانه Tkinter توسعه داده شده است. این برنامه علاوه بر انجام
-محاسبات روزمره، مجموعه‌ای از توابع علمی و ریاضی را نیز در اختیار شما قرار
-می‌دهد.
+**MOEINIT Calculator** یک نرم‌افزار ماشین‌حساب دسکتاپ سبک است که با زبان Python و کتابخانه Tkinter توسعه داده شده است. این برنامه علاوه بر انجام محاسبات روزمره، مجموعه‌ای از توابع علمی و ریاضی را نیز در اختیار شما قرار می‌دهد.
 
-این نرم‌افزار با تمرکز بر سادگی و تجربه کاربری مناسب طراحی شده و از
-صفحه‌کلید، تاریخچه محاسبات و پوسته‌های روشن و تاریک پشتیبانی می‌کند. نسخه
-دسکتاپ آن برای **سیستم‌عامل‌های ویندوز و لینوکس** ارائه شده است.
+این نرم‌افزار با تمرکز بر سادگی و تجربه کاربری مناسب طراحی شده و از صفحه‌کلید، تاریخچه محاسبات و پوسته‌های روشن و تاریک پشتیبانی می‌کند. نسخه دسکتاپ آن برای **سیستم‌عامل‌های ویندوز و لینوکس** ارائه شده است.
 
 ## ✨ امکانات
 
--   ➕ انجام عملیات اصلی ریاضی: جمع، تفریق، ضرب و تقسیم
--   🧪 توابع علمی: جذر، قدرمطلق، توان و لگاریتم مبنای ۱۰
--   📐 توابع مثلثاتی: سینوس، کسینوس و تانژانت (برحسب درجه)
--   📊 محاسبه درصد
--   🌓 پوسته روشن و تاریک
--   🕘 تاریخچه محاسبات و امکان استفاده مجدد از نتایج قبلی
--   ⌨️ امکان ورود اطلاعات و انجام محاسبات با صفحه‌کلید
--   🖥️ نسخه دسکتاپ برای ویندوز و لینوکس
--   🎨 رابط کاربری ساده و دکمه‌های اختصاصی ماشین‌حساب
+- ➕ انجام عملیات اصلی ریاضی: جمع، تفریق، ضرب و تقسیم
+- 🧪 توابع علمی: جذر، قدرمطلق، توان و لگاریتم مبنای ۱۰
+- 📐 توابع مثلثاتی: سینوس، کسینوس و تانژانت (برحسب درجه)
+- 📊 محاسبه درصد
+- 🌓 پوسته روشن و تاریک
+- 🕘 تاریخچه محاسبات و امکان استفاده مجدد از نتایج قبلی
+- ⌨️ امکان ورود اطلاعات و انجام محاسبات با صفحه‌کلید
+- 🖥️ نسخه دسکتاپ برای ویندوز و لینوکس
+- 🎨 رابط کاربری ساده و دکمه‌های اختصاصی ماشین‌حساب
 
 ## 🛠️ فناوری‌های استفاده‌شده
 
--   Python
--   Tkinter (کتابخانه استاندارد رابط گرافیکی پایتون)
--   کتابخانه‌های استاندارد پایتون: `ast`، `math`، `operator`، `pathlib` و
-    `sys`
+- Python
+- Tkinter (کتابخانه استاندارد رابط گرافیکی پایتون)
+- کتابخانه‌های استاندارد پایتون: `ast`، `math`، `operator`، `pathlib` و `sys`
 
 ## 📥 نصب و راه‌اندازی
 
@@ -201,48 +183,45 @@ Python و کتابخانه Tkinter توسعه داده شده است. این ب�
 
 **۱. دریافت پروژه از گیت‌هاب:**
 
-``` bash
+```bash
 git clone https://github.com/moeinhe83/Calculator.git
 ```
 
 **۲. ورود به پوشه پروژه:**
 
-``` bash
+```bash
 cd Calculator
 ```
 
 **۳. اطمینان از نصب بودن Python و Tkinter**
 
-در توزیع‌های لینوکسی مبتنی بر Ubuntu و Debian، در صورت نصب نبودن Tkinter
-دستورهای زیر را اجرا کنید:
+در توزیع‌های لینوکسی مبتنی بر Ubuntu و Debian، در صورت نصب نبودن Tkinter دستورهای زیر را اجرا کنید:
 
-``` bash
+```bash
 sudo apt update
 sudo apt install python3-tk
 ```
 
 **۴. اجرای برنامه:**
 
-``` bash
+```bash
 python3 calculator.py
 ```
 
 در ویندوز می‌توانید از دستور زیر استفاده کنید:
 
-``` bash
+```bash
 python calculator.py
 ```
 
 ### روش دوم: دانلود نسخه اجرایی دسکتاپ
 
-می‌توانید نسخه آماده و مستقل نرم‌افزار را متناسب با سیستم‌عامل خود از بخش
-**GitHub Releases** دانلود کنید.
+می‌توانید نسخه آماده و مستقل نرم‌افزار را متناسب با سیستم‌عامل خود از بخش **GitHub Releases** دانلود کنید.
 
--   **ویندوز:** فایل `calculator.exe` را اجرا کنید.
--   **لینوکس:** ابتدا مجوز اجرا را به فایل `calculator` بدهید و سپس آن
-    را اجرا کنید:
+- **ویندوز:** فایل `calculator.exe` را اجرا کنید.
+- **لینوکس:** ابتدا مجوز اجرا را به فایل `calculator` بدهید و سپس آن را اجرا کنید:
 
-``` bash
+```bash
 chmod +x calculator
 ./calculator
 ```
@@ -251,29 +230,32 @@ chmod +x calculator
 
 ## ⌨️ کلیدهای میانبر صفحه‌کلید
 
--   `0` تا `9`: وارد کردن اعداد
--   `+`، `-`، `*`، `/`: انجام عملیات ریاضی
--   `.`: درج ممیز
--   `(` و `)`: پرانتز
--   `Enter`: محاسبه نتیجه
--   `Backspace`: حذف آخرین کاراکتر
--   `Esc`: پاک کردن عبارت فعلی
--   `^`: عملیات توان
+- `0` تا `9`: وارد کردن اعداد
+- `+`، `-`، `*`، `/`: انجام عملیات ریاضی
+- `.`: درج ممیز
+- `(` و `)`: پرانتز
+- `Enter`: محاسبه نتیجه
+- `Backspace`: حذف آخرین کاراکتر
+- `Esc`: پاک کردن عبارت فعلی
+- `^`: عملیات توان
 
 ## 📸 تصاویر برنامه
 
-در ادامه می‌توانید تصاویر محیط نرم‌افزار MOEINIT Calculator را مشاهده
-کنید:
+در ادامه می‌توانید تصاویر محیط نرم‌افزار MOEINIT Calculator را مشاهده کنید:
 
-::: {align="center"}
-### تصویر اول
+<div dir="rtl" align="center">
 
-`<img src="1.png" width="85%" alt="MOEINIT Calculator Screenshot 1">`{=html}
+<h3>تصویر اول</h3>
 
-### تصویر دوم
+<img src="./1.png" width="85%" alt="MOEINIT Calculator Screenshot 1">
 
-`<img src="2.png" width="85%" alt="MOEINIT Calculator Screenshot 2">`{=html}
-:::
+<br><br>
+
+<h3>تصویر دوم</h3>
+
+<img src="./2.png" width="85%" alt="MOEINIT Calculator Screenshot 2">
+
+</div>
 
 ## ⚖️ حقوق مالکیت معنوی و مجوز استفاده
 
@@ -283,33 +265,28 @@ chmod +x calculator
 
 حق نشر © ۲۰۲۶ متعلق به Moein Heshmati است. تمامی حقوق محفوظ است.
 
-نرم‌افزار MOEINIT Calculator تحت مجوز اختصاصی **Moein Heshmati Personal
-Use License (MH-PUL 1.0)** منتشر می‌شود.
+نرم‌افزار MOEINIT Calculator تحت مجوز اختصاصی **Moein Heshmati Personal Use License (MH-PUL 1.0)** منتشر می‌شود.
 
-مطابق با شرایط مندرج در فایل `LICENSE`، شما مجاز هستید از این نرم‌افزار
-برای اهداف شخصی و آموزشی استفاده کنید، کد منبع آن را مشاهده کنید و
-درباره نحوه عملکرد آن مطالعه کنید.
+مطابق با شرایط مندرج در فایل `LICENSE`، شما مجاز هستید از این نرم‌افزار برای اهداف شخصی و آموزشی استفاده کنید، کد منبع آن را مشاهده کنید و درباره نحوه عملکرد آن مطالعه کنید.
 
-هرگونه بازنشر، انتشار مجدد، فروش مجدد یا استفاده تجاری از این پروژه بدون
-دریافت اجازه کتبی قبلی از صاحب حقوق اثر ممنوع است.
+هرگونه بازنشر، انتشار مجدد، فروش مجدد یا استفاده تجاری از این پروژه بدون دریافت اجازه کتبی قبلی از صاحب حقوق اثر ممنوع است.
 
-لطفاً این پروژه را به نام خود معرفی نکنید و در مالکیت اصلی آن ایجاد ابهام
-نکنید.
+لطفاً این پروژه را به نام خود معرفی نکنید و در مالکیت اصلی آن ایجاد ابهام نکنید.
 
 **مخزن رسمی پروژه:**
 
 https://github.com/moeinhe83/Calculator
 
-برای دریافت مجوزهای خاص، کسب اجازه استفاده یا درخواست همکاری تجاری، لطفاً
-با صاحب حقوق اثر تماس بگیرید.
+برای دریافت مجوزهای خاص، کسب اجازه استفاده یا درخواست همکاری تجاری، لطفاً با صاحب حقوق اثر تماس بگیرید.
 
-از احترام شما به حقوق سازنده و حمایت از توسعه منصفانه نرم‌افزار
-سپاسگزاریم. ❤️
+از احترام شما به حقوق سازنده و حمایت از توسعه منصفانه نرم‌افزار سپاسگزاریم. ❤️
 
-------------------------------------------------------------------------
+---
 
-::: {align="center"}
-### ❤️ Thank You for Supporting MOEINIT Calculator
+<div align="center">
 
-**Developed and maintained by Moein Heshmati**
-:::
+<h3>❤️ Thank You for Supporting MOEINIT Calculator</h3>
+
+<strong>Developed and maintained by Moein Heshmati</strong>
+
+</div>
