@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
 
 <img src="moeinitcalculator.png" width="100%" alt="MOEINIT Calculator Banner">
 
@@ -14,6 +14,7 @@
 [![License](https://img.shields.io/badge/License-MH--PUL%201.0-green.svg)]()
 :::
 
+<div>
 ------------------------------------------------------------------------
 
 # English
